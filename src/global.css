@@ -1,49 +1,87 @@
+/* ----------------- GLOBAL ----------------- */
 * {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
+    font-family: Arial, sans-serif;
 }
 
+/* ----------------- NAVBAR ----------------- */
 nav {
-    background-color: #b39ddb;
+    background: linear-gradient(90deg, #6b4c7c, #a0848b); /* muted purple + soft brown */
     width: 100%;
-    height: 9vh;
+    height: 12vh; /* taller navbar */
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    font-size: 20px;
-    color: white;
-    padding: 0 20px;
-    border-bottom: 1px solid #2b4353;
+    justify-content: center; /* center the title */
+    position: relative;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    border-bottom: 1px solid #5c3d5c;
+    padding: 0 30px;
 }
 
-.crud {
-    color: #27063a;
-    font-weight: bold;
-}
-.oper {
-    color: #13062f;
-    font-weight: bold;
+.nav-title {
+    text-align: center;
+    color: #fff;
 }
 
+.nav-title span:first-child {
+    font-size: 26px;
+    font-weight: bold;
+    color: #e0d4e5; /* soft light purple */
+}
+
+.nav-title span:last-child {
+    font-size: 16px;
+    color: #d4c1b8; /* soft brown shade */
+    font-weight: 500;
+}
+
+/* Register/Login buttons */
 .register-block {
+    position: absolute;
+    right: 30px;
     display: flex;
-    gap: 10px;
-}
-.register-block a {
-    text-decoration: none;
-    color: #fdd9e5;
-    font-weight: bold;
+    gap: 12px;
 }
 
-/* Sidebar */
+.register-block a, .logout-btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.register-block a {
+    background-color: #cfa3d3; /* muted soft purple */
+    color: #4b2c2c; /* dark brown */
+}
+
+.register-block a:hover {
+    background-color: #b887b6;
+}
+
+.logout-btn {
+    background-color: #9c6b57; /* soft brown */
+    color: #fff;
+    border: none;
+}
+
+.logout-btn:hover {
+    background-color: #7f5342;
+}
+
+/* ----------------- SIDEBAR ----------------- */
 .sidebar {
     display: flex;
 }
 .layout {
     display: flex;
     flex-direction: column;
-    background-color: #b39ddb;
+    background-color: #6b4c7c;
     width: 15%;
     height: 100vh;
     font-size: 20px;
@@ -51,8 +89,8 @@ nav {
     padding: 20px 0;
 }
 .layout ul li a {
-    background-color: #4b2c5e;
-    color: #ffe5d4;
+    background-color: #8d6690;
+    color: #fff;
     text-decoration: none;
     display: block;
     width: 180px;
@@ -61,7 +99,7 @@ nav {
     border-radius: 5px;
 }
 
-/* Main Container */
+/* ----------------- MAIN CONTAINER ----------------- */
 .userBlock {
     margin: 40px;
     flex: 1;
@@ -73,31 +111,31 @@ nav {
 }
 .container h1 {
     font-size: 30px;
-    color: #4b2c5e;
+    color: #6b4c7c;
 }
 
-/* Table */
+/* ----------------- TABLE ----------------- */
 table {
     border-collapse: collapse;
     width: 100%;
 }
 th, td {
     padding: 16px;
-    border: 1px solid #4b2c5e;
+    border: 1px solid #6b4c7c;
     font-size: 18px;
-    color: #4b2c5e;
+    color: #6b4c7c;
     text-align: left;
 }
 th {
-    background-color: #9c85ab;
+    background-color: #a0848b;
     font-weight: 600;
     font-size: 20px;
 }
 
-/* Form */
+/* ----------------- FORM ----------------- */
 .form-content {
     font-weight: 700;
-    color: #4b2c5e;
+    color: #6b4c7c;
     font-size: 20px;
     width: 100%;
     max-width: 400px;
@@ -105,7 +143,7 @@ th {
 }
 .inner-content h1 {
     font-size: 30px;
-    color: #4b2c5e;
+    color: #6b4c7c;
 }
 .inner-content form {
     padding: 20px;
@@ -119,32 +157,92 @@ th {
 }
 .form-group input {
     width: 100%;
-    border: 1px solid #4b2c5e;
+    border: 1px solid #6b4c7c;
     padding: 10px;
     border-radius: 4px;
 }
 .form-group button {
-    background-color: #4b2c5e;
+    background-color: #9c6b57;
     color: whitesmoke;
     padding: 10px;
     border: none;
     border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.form-group button:hover {
+    background-color: #7f5342;
 }
 
+/* ----------------- SEARCH BAR ----------------- */
+.search-bar {
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 10;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
 
+.search-bar input {
+    padding: 10px 15px;
+    border: 2px solid #6b4c7c;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 280px;
+    max-width: 100%;
+    outline: none;
+    transition: 0.3s;
+}
 
-/*  Responsive */
+.search-bar input:focus {
+    border-color: #9c6b57;
+    box-shadow: 0 0 5px rgba(156,107,87,0.5);
+}
+
+/* ----------------- USER CARD ----------------- */
+.user-card {
+    border-left: 8px solid #9c6b57; 
+    background-color: #f5f0f5;
+    padding: 15px;
+    margin: 10px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.user-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.user-card h1 {
+    font-size: 24px;
+    color: #6b4c7c;
+    margin-bottom: 10px;
+}
+
+.user-card h3 {
+    font-size: 18px;
+    color: #9c6b57;
+}
+
+/* ----------------- RESPONSIVE ----------------- */
 @media screen and (max-width: 768px) {
     .layout {
         display: none;
     }
     nav {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
         height: auto;
         padding: 10px;
     }
     .register-block {
+        position: static;
         margin-top: 10px;
     }
     .container, .userBlock {
@@ -157,56 +255,4 @@ th {
     .form-content {
         width: 90%;
     }
-}
-.search-bar {
-  display: flex;
-  justify-content: flex-end;
-  position: sticky;
-  top: 0;
-  background-color: white;
-  z-index: 10;
-  padding: 10px 0;
-  margin-bottom: 20px;
-}
-
-.search-bar input {
-  padding: 10px 15px;
-  border: 2px solid #4b2c5e;
-  border-radius: 8px;
-  font-size: 16px;
-  width: 280px;
-  max-width: 100%;
-  outline: none;
-  transition: 0.3s;
-}
-
-.search-bar input:focus {
-  border-color: #27063a;
-  box-shadow: 0 0 5px rgba(75, 44, 94, 0.5);
-}
-.user-card {
-  
-  border-left: 8px solid #4b2c5e; /* purple color */
-  background-color: #f0f0f0;
-  padding: 15px;
-  margin: 10px;
-  width: 300px;
-  border-radius: 8px;
-  box-shadow: 0 0 5px rgba(0,0,0,0.1);
-}
-
-.user-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-}
-
-.user-card h1 {
-  font-size: 24px;
-  color: #4b2c5e;
-  margin-bottom: 10px;
-}
-
-.user-card h3 {
-  font-size: 18px;
-  color: #5e3d78;
 }

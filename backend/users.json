@@ -1,17 +1,10 @@
 {
   "users": [
     {
-      "id": "b76a",
-      "firstname": "Bille",
+      "id": "4d88",
+      "firstname": "Bill",
       "lastname": "Kalyan",
-      "age": "18",
-      "city": "ananthapur"
-    },
-    {
-      "id": "d42a",
-      "firstname": "Bille",
-      "lastname": "Kalyan",
-      "age": "",
+      "age": "22",
       "city": "ananthapur"
     }
   ]
