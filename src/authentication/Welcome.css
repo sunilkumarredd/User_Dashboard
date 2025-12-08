@@ -1,0 +1,163 @@
+/* welcome.css - friendly, readable, not too bright */
+
+/* Layout */
+.welcome-root {
+  min-height: calc(100vh - 60px); /* allow for navbar height if any */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: linear-gradient(135deg, #f3f8ff 0%, #fffaf3 100%);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  gap: 28px;
+  align-items: stretch;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(24, 24, 35, 0.08);
+  overflow: hidden;
+  padding: 28px;
+}
+
+/* Left column */
+.welcome-left {
+  flex: 1;
+  padding: 10px 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.welcome-left h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  color: #203a4a; /* muted deep teal */
+  letter-spacing: -0.2px;
+}
+
+.welcome-sub {
+  margin: 0 0 18px;
+  color: #475b66;
+  line-height: 1.5;
+}
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.btn {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #2a9df4, #2fb5d6);
+  color: white;
+  box-shadow: 0 6px 18px rgba(43, 147, 235, 0.18);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid #ffd7a8;
+  color: #9b5b2e;
+}
+
+/* feature list */
+.welcome-features {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: #35535a;
+  font-weight: 500;
+}
+
+.welcome-features li {
+  margin-bottom: 8px;
+}
+
+/* Right column (visual) */
+.welcome-right {
+  width: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  position: relative;
+}
+
+.hero {
+  width: 100%;
+  height: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-circle {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fff2d6, #ffd7a8 40%, transparent 70%);
+  filter: blur(10px);
+  transform: translate(-10px, -10px);
+}
+
+.hero-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(79, 71, 93, 0.06);
+  text-align: center;
+  width: 85%;
+}
+
+.hero-card h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #6b2f6b; /* subtle violet family shade */
+}
+
+.hero-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #465a61;
+}
+
+/* footer */
+.welcome-footer {
+  margin-top: 18px;
+  color: #6b6b6b;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 880px) {
+  .welcome-card {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .welcome-right {
+    width: 100%;
+    order: -1;
+    margin-bottom: 10px;
+  }
+}

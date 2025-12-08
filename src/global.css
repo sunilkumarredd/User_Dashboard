@@ -256,3 +256,41 @@ th {
         width: 90%;
     }
 }
+
+/* ===== Users page: No users message ===== */
+.no-users {
+  text-align: center;
+  padding: 40px;
+  background-color: #f0f4f8;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.no-users h2 {
+  color: #4b2c5e;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.no-users p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.no-users button {
+  padding: 10px 20px;
+  background-color: #ffb5b5;
+  color: #155263;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.no-users button:hover {
+  background-color: #d0eef4;
+  color: #4b2c5e;
+}
+

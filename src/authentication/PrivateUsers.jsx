@@ -1,13 +1,13 @@
-import React from 'react'
-import Login from './Login'
+import { Navigate } from "react-router-dom";
 
-const PrivateUsers = (props) => {
-  let token=localStorage.getItem("TOKEN")
-  if(token){
-    return props.children
-  }else{
-    return <Login/>
+const PrivateUsers = ({ children }) => {
+  const token = localStorage.getItem("TOKEN");
+
+  if (!token) {
+    return <Navigate to="/" replace />;  // ALWAYS go to Welcome (index route)
   }
-}
 
-export default PrivateUsers
+  return children;
+};
+
+export default PrivateUsers;
