@@ -23,6 +23,12 @@
       "email": "abc@gmail.com",
       "password": "123",
       "profpic": ""
+    },
+    {
+      "id": "e45f",
+      "email": "chndsnl@gmail.com",
+      "password": "123456",
+      "profpic": ""
     }
   ]
 }
